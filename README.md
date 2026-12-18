@@ -1,68 +1,28 @@
-<h1 align="center">Hello World 👋, I'm Akhtar Ansari </h1>
-<h3 align="center">A passionate developer, exploring the multiverse of 1's & 0's</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+<h1 align="center">Hi 👋, I'm Akhtar Ansari</h1>
+<h3 align="center">Software Development Engineer (Java Backend) · Distributed Systems · Microservices · Cloud (GCP)</h3>
 
-
-- - 🔭 I’m a **Full Stack Development** with a focus on:
-  - **JAVA Back-End & Spring**
-  - **React for Front-End**
-  - **Generative AI**
-  - **Manual Quality Analysis**
-
-## Expertise
-
-- 💬 Ask me about:
-  - **Spring**
-  - **Java**
-  - **Hibernate**
-  - **JavaScript**
-  - **React**
-  - **Generative AI**
-  - **Manual Quality Analysis**
- 
-- 📫 You will find me at **akhtaransari.info@gmail.com**
-
-- ⚡ Fun fact - **I Like Gains 😁**
-
-<h3 align="left">Lets talk:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/akhtarprofile" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/akhtarprofile/" height="30" width="40" /></a>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/>
-  </a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://akhtaransari.github.io" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
-  <a href="https://postman.com" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
-  </a>
-  <a href="https://spring.io/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/>
-  </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/akhtarprofile/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:akhtaransari.info@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
+### About Me
+- 💼 **Software Development Engineer (Backend)** at **NoBrokerHood (NoBroker Technologies)** — building high-throughput Java/Spring Boot microservices, event-driven pipelines, monetization engines, and IoT access systems serving millions of daily users.
+- 🚀 Shipped **839+ production commits** and **615+ merged PRs** across 9 repositories; architected the **AdScope** ad-analytics microservice (Spring Boot, BigQuery, Kafka, Redis, MySQL, Liquibase) from scratch.
+- 🎓 **Masai School Accredited** (2,160 hrs Java Backend · Student Senator) · **Dual MBA** (Operations & Marketing) · **Google Cloud** Scalable Java Microservices Certified.
+- 💬 Ask me about **Java, Spring Boot, Microservices, Apache Kafka, Redis, MySQL/MongoDB Performance Tuning, System Design, and GCP**.
 
+### Core Tech Stack
+- **Languages:** Java, SQL, JavaScript, Solidity
+- **Backend & Frameworks:** Spring Boot, Spring MVC, Spring Data JPA, Hibernate ORM, Spring Security (JWT, OAuth 2.0, RBAC), Spring WebFlux, JUnit 5, Mockito, Maven, Gradle
+- **Messaging & Event-Driven:** Apache Kafka (Producers, Consumers, Kafka Streams), GCP Cloud Functions
+- **Databases & Caching:** MySQL, PostgreSQL, MongoDB (TTL Indexes), Redis (Caching & Non-blocking Deduplication), Caffeine Cache, Elasticsearch
+- **Cloud, DevOps & Observability:** GCP (BigQuery, Cloud Functions, Datastore, GKE), Docker, Kubernetes, Liquibase, Terraform, Jenkins, GitHub Actions, Elastic APM, ELK Stack, Prometheus, Grafana
+
+### Featured Repositories
+- **[PayWithStripe](https://github.com/akhtaransari/PayWithStripe)** — Dockerized Java Spring Boot payment gateway microservice integrating Stripe Payment Intents with Makefile automation & Postman suite.
+- **[ClientManager](https://github.com/akhtaransari/ClientManager)** — Full-stack Customer Management platform (Spring Boot, MySQL, React) with JWT security, pagination, sorting, search & remote API sync.
+- **[AcademiaPortal](https://github.com/akhtaransari/academiaportal)** — College directory REST API (Spring Boot, Spring Data JPA, PostgreSQL) with custom exception handling & JUnit 5 / Mockito test coverage.
+- **[MediConnect](https://github.com/akhtaransari/mediconnect)** — Healthcare backend matching patients to specialist doctors by symptom & city with Swagger UI & JUnit tests.
+- **[Product Finder (loqoai)](https://github.com/akhtaransari/loqoai)** — Spring Boot product search & multi-criteria filtering/sorting API.
+- **[AI Teacher](https://github.com/akhtaransari/ai-teacher)** — Spring Boot & reactive WebFlux AI language-learning backend service.
